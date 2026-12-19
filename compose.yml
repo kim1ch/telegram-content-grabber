@@ -1,0 +1,7 @@
+services:
+  bot:
+    build: .
+    container_name: telegram-content-grabber
+    restart: unless-stopped
+    volumes:
+      - .:/app

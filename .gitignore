@@ -1,0 +1,8 @@
+.env
+*.session
+*.session-journal
+forwarder.db
+media/
+*.log
+__pycache__/
+.venv/
