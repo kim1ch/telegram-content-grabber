@@ -1,4 +1,4 @@
-# TELEGRAM-CONTENT_GRABBER
+# TELEGRAM-CONTENT-GRABBER
 
 Telegram content grabber and bot wrapper that forwards posts from donor channels without the "Forwarded" tag, supports button moderation, and translates/restyles messages via API. Runs in Docker.
 
