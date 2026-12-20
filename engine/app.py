@@ -34,7 +34,7 @@ class Application:
             await ctx.bot.start(bot_token=cfg.bot_token)
             # весь текст бота — простой: в названиях каналов и промптах бывают * _ ` , их не надо разбирать как markdown
             ctx.bot.parse_mode = None
-            await ctx.user.start()  # при первом запуске спросит телефон/код/2FA второго аккаунта
+            await ctx.user.start()  # при первом запуске спросит телефон/код/2FA аккаунта
             await ctx.user.get_dialogs()  # прогрев кэша, чтобы находить каналы по id
 
             self.collector.register()
