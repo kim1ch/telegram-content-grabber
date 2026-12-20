@@ -27,8 +27,8 @@ Telegram content grabber and bot wrapper that forwards posts from donor channels
 ## Option 2: Local (Python)
 1. Create a virtual environment and install dependencies:
    ```bash
-   python -m venv venv
-   source venv/bin/activate  # On Windows: venv\Scripts\activate
+   python -m venv .venv
+   source .venv/bin/activate  # On Windows: .venv\Scripts\activate
    pip install -r requirements.txt
    ```
 2. Fill in `.env` and run:
