@@ -10,8 +10,12 @@
 - Запуск через Docker
 
 ## Запуск
+1. Создайте файл .env и заполните его
 ```bash
 cp .env.example .env
+```
+2. Запускаем проект в docker
+```bash
 docker compose up -d --build
 ```
 ## Второй вариант: Локально (Python)
