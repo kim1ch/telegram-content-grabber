@@ -27,8 +27,8 @@
 ## Второй вариант: Локально (Python)
 1. Создайте виртуальное окружение и установите зависимости:
    ```bash
-   python -m venv venv
-   source venv/bin/activate  # On Windows: venv\Scripts\activate
+   python -m venv .venv
+   source .venv/bin/activate  # On Windows: .venv\Scripts\activate
    pip install -r requirements.txt
    ```
 2. Заполните `.env` и запустите в терминале:
