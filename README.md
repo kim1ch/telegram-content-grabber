@@ -14,11 +14,16 @@ Telegram content grabber and bot wrapper that forwards posts from donor channels
    ```bash
    cp .env.example .env
    ```
-2. Start with Docker:
+2. Run initial setup with docker(enter required data):
    ```bash
-   docker compose up -d --build
+   docker compose run --rm --build -it bot
    ```
-
+   Then press Ctrl+C once done
+   
+4. Start the project in the background
+   ```bash
+   docker compose up -d
+   ```
 ## Option 2: Local (Python)
 1. Create a virtual environment and install dependencies:
    ```bash
