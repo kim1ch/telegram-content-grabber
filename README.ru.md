@@ -1,0 +1,27 @@
+# TELEGRAM-CONTENT-GRABBER
+
+Бот и движок для сбора постов из каналов-доноров и публикации без плашки «Переслано», с модерацией кнопками и переводом/сменой стиля через API.
+
+## Что умеет
+- Пересылка постов без подписи «Переслано»
+- Модерация кнопками через `bot.py`
+- Перевод и смена стиля по API
+- Логика в пакете `engine/`
+- Запуск через Docker
+
+## Запуск
+```bash
+cp .env.example .env
+docker compose up -d --build
+```
+## Второй вариант: Локально (Python)
+1. Создайте виртуальное окружение и установите зависимости:
+   ```bash
+   python -m venv venv
+   source venv/bin/activate  # On Windows: venv\Scripts\activate
+   pip install -r requirements.txt
+   ```
+2. Заполните `.env` и запустите в терминале:
+   ```bash
+   python bot.py
+   ```
